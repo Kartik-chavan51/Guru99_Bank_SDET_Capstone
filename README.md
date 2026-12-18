@@ -15,4 +15,4 @@ Manager Home Page Title Validation: Verifies that the application navigates to t
 Home Page Hyperlink Validation: Checks the presence of the Manager and New Customer hyperlinks on the home page.
 
 
-All screenshots captured during failed test case executions are stored in the output_folder directory.
+All screenshots captured during passed test case executions are stored in the output_folder directory.

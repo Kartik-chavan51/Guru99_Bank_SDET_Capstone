@@ -6,7 +6,7 @@ The framework automates the following five test scenarios:
 
 Login Page Title Validation: Verifies that the Guru99 Bank login page displays the expected page title.
 
-Login Page UI Validation: Checks the presence and visibility of User ID, Password, LOGIN, and RESET elements.
+Login Page UI Validation: Checks the presence and visibility of User ID, Password, LOGIN.
 
 Successful Login Validation: Reads valid login credentials from Excel and verifies successful authentication.
 
